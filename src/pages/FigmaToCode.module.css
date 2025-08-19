@@ -1,0 +1,145 @@
+/* Flight Search Interface Styles */
+.container {
+  max-width: 1296px;
+  margin: 0 auto;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  background: #f9fafc;
+  min-height: calc(100vh - 80px);
+}
+
+/* Form Card Styles */
+.formCard {
+  background: #ffffff;
+  border-radius: 1rem;
+  box-shadow: 
+    0px 2px 2px -1px rgba(82, 88, 102, 0.04),
+    0px 6px 12px -2px rgba(82, 88, 102, 0.04),
+    0px 8px 20px 0px rgba(82, 88, 102, 0.04);
+  padding: 1.5rem;
+}
+
+.formHeader {
+  display: grid;
+  grid-template-columns: max-content 1fr max-content;
+  gap: 1.5rem;
+  align-items: center;
+  width: 100%;
+}
+
+.title {
+  font-family: 'Geologica', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 400;
+  line-height: 1.56;
+  color: #222530;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.formInputs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  flex: 1;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.formActions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+/* Table Card Styles */
+.tableCard {
+  background: #ffffff;
+  border-radius: 1rem;
+  box-shadow: 
+    0px 2px 2px -1px rgba(82, 88, 102, 0.04),
+    0px 6px 12px -2px rgba(82, 88, 102, 0.04),
+    0px 8px 20px 0px rgba(82, 88, 102, 0.04);
+  padding: 1.5rem;
+  flex: 1;
+}
+
+.tabContent {
+  padding-top: 0.75rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    padding: 0.5rem;
+  }
+  
+  .formHeader {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    text-align: center;
+  }
+  
+  .formInputs {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .formActions {
+    justify-content: center;
+  }
+  
+  .title {
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .formActions {
+    flex-direction: column;
+    width: 100%;
+  }
+  
+  .formActions tk-button {
+    width: 100%;
+  }
+}
+
+/* Custom button focus styles for accessibility */
+.formActions tk-button:focus {
+  outline: 2px solid #abc9fb;
+  outline-offset: 2px;
+}
+
+/* Ensure proper spacing for table */
+.tabContent tk-table {
+  width: 100%;
+}
+
+/* Typography consistency */
+.container * {
+  font-family: 'Geologica', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* Loading and interaction states */
+.formCard:hover {
+  box-shadow: 
+    0px 4px 4px -2px rgba(82, 88, 102, 0.06),
+    0px 8px 16px -4px rgba(82, 88, 102, 0.06),
+    0px 12px 24px 0px rgba(82, 88, 102, 0.06);
+  transition: box-shadow 0.2s ease-in-out;
+}
+
+.tableCard:hover {
+  box-shadow: 
+    0px 4px 4px -2px rgba(82, 88, 102, 0.06),
+    0px 8px 16px -4px rgba(82, 88, 102, 0.06),
+    0px 12px 24px 0px rgba(82, 88, 102, 0.06);
+  transition: box-shadow 0.2s ease-in-out;
+}

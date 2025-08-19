@@ -1,0 +1,62 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: dark;
+  color: var(--app-text-primary, #f8fafc);
+  background-color: var(--figma-background, #0f0f23);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: var(--app-primary, #646cff);
+  text-decoration: inherit;
+}
+a:hover {
+  color: var(--app-primary-dark, #535bf2);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--figma-background, #0f0f23);
+  color: var(--app-text-primary, #f8fafc);
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+  color: var(--app-text-primary, #f8fafc);
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid var(--figma-border, #404040);
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: var(--figma-surface-container, #16213e);
+  color: var(--app-text-primary, #f8fafc);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+button:hover {
+  border-color: var(--app-primary, #8b5cf6);
+  background-color: var(--figma-hover, rgba(26, 26, 46, 0.9));
+}
+button:focus,
+button:focus-visible {
+  outline: 2px solid var(--app-primary, #8b5cf6);
+  outline-offset: 2px;
+}
+
+/* Light theme is now the default with Takeoff UI design tokens */
+/* Dark theme support can be added later if needed */

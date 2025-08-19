@@ -1,0 +1,394 @@
+/* Reset and Base Styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--tk-color-surface-base);
+}
+
+/* App Layout */
+.App {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 50%, #16213e 100%);
+}
+
+.main-content {
+  min-height: calc(100vh - 80px);
+  background: var(--figma-background);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .main-content {
+    padding: 1rem;
+  }
+}
+
+/* Override any unwanted global styles */
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Dark Purple Gradient Theme Design System */
+:root {
+  /* Dark Purple Base Colors */
+  --figma-background: #ffffff;
+  --figma-surface: #1a1a2e;
+  --figma-surface-container: #16213e;
+  --figma-surface-bright: #2d2d44;
+  
+  /* Purple Brand Colors */
+  --app-primary: #8b5cf6;
+  --app-primary-light: #a78bfa;
+  --app-primary-dark: #7c3aed;
+  
+  /* Complementary Colors */
+  --app-secondary: #06b6d4;
+  --app-info: #3b82f6;
+  --app-success: #10b981;
+  --app-warning: #f59e0b;
+  --app-danger: #ef4444;
+  
+  /* Purple-tinted Neutrals */
+  --app-neutral: #6b7280;
+  --app-neutral-light: #9ca3af;
+  --app-neutral-dark: #374151;
+  
+  /* Text Colors for Dark Purple Theme */
+  --app-text-primary: #f8fafc;
+  --app-text-secondary: #e2e8f0;
+  --app-text-muted: #94a3b8;
+  --app-text-disabled: #64748b;
+  
+  /* Purple Theme Surfaces */
+  --figma-card-bg: rgba(26, 26, 46, 0.8);
+  --figma-border: rgba(139, 92, 246, 0.2);
+  --figma-shadow: rgba(139, 92, 246, 0.1);
+  
+  /* Interactive States */
+  --figma-hover: rgba(26, 26, 46, 0.9);
+  --figma-active: rgba(139, 92, 246, 0.1);
+}
+
+/* Enhanced Takeoff UI Component Styles */
+.tk-button {
+  transition: all 0.2s ease-in-out;
+}
+
+.tk-card {
+  box-shadow: 0 2px 8px var(--figma-shadow);
+  border: 1px solid var(--figma-border);
+}
+
+/* Purple Theme Gradients */
+.gradient-primary {
+  background: linear-gradient(135deg, var(--app-primary) 0%, var(--app-primary-dark) 100%);
+}
+
+.gradient-info {
+  background: linear-gradient(135deg, var(--app-info) 0%, #2563eb 100%);
+}
+
+.gradient-surface {
+  background: linear-gradient(135deg, var(--figma-surface) 0%, var(--figma-surface-container) 100%);
+}
+
+.gradient-dark {
+  background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 50%, #16213e 100%);
+}
+
+.gradient-purple {
+  background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 50%, #6d28d9 100%);
+}
+
+.gradient-purple-dark {
+  background: linear-gradient(135deg, #1e1b4b 0%, #312e81 50%, #3730a3 100%);
+}
+
+/* TkLayout No-Sidebar Styles */
+.layout-container-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.layout-no-sidebar {
+  width: 100%;
+}
+
+.layout-content-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.layout-content {
+  flex: 1;
+}
+
+.tk-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.tk-footer {
+  margin-top: auto;
+}
+
+/* TkHeader Professional Styles */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.tk-header {
+  z-index: 999;
+  width: 100%;
+  color: var(--topbar-item-text-color, #333);
+  border-bottom: var(--spacing-px, 1px) solid var(--border-light, #e1e4ea);
+  background: var(--static-light, #ffffff);
+  box-shadow:
+    0px 2px 2px -1px var(--shadow-black-alpha-base, rgba(0, 0, 0, 0.1)),
+    0px 6px 12px -2px var(--shadow-black-alpha-base, rgba(0, 0, 0, 0.1)),
+    0px 8px 20px 0px var(--shadow-black-alpha-base, rgba(0, 0, 0, 0.1));
+}
+
+.tk-header .w-full {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 56px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.tk-header .w-full.base {
+  height: 60px;
+}
+
+.tk-header .w-full.large {
+  height: 72px;
+}
+
+.tk-header-start {
+  display: flex;
+  align-items: center;
+}
+
+.tk-header-start .tk-header-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-darkest, #222530);
+  text-decoration: none;
+}
+
+.tk-header-center {
+  margin: 0px 32px;
+  height: 100%;
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .tk-header-center {
+    display: flex;
+    flex: 1;
+  }
+  
+  .tk-header-center.center {
+    justify-content: center;
+  }
+}
+
+.tk-header-center .tk-menu-item-group {
+  height: 100%;
+  display: flex;
+  gap: 1px;
+}
+
+.tk-header-center .tk-menu-item {
+  color: var(--icon-base, #666);
+  display: flex;
+  gap: 6px;
+  padding: 0px 12px;
+  font-size: 14px;
+  align-items: center;
+  height: 100%;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.tk-header-center .tk-menu-item.active {
+  position: relative;
+  color: var(--text-darkest, #222530);
+}
+
+.tk-header-center .tk-menu-item.active:after {
+  content: "";
+  width: 100%;
+  position: absolute;
+  height: 2px;
+  border-radius: var(--radius-full, 9999px) var(--radius-full, 9999px) 0px 0px;
+  bottom: 0px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--primary-base, #8b5cf6);
+}
+
+.tk-header-end {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.tk-header-end .tk-header-action-button-group {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.tk-header-end .tk-header-action {
+  display: flex;
+  padding: 10px;
+  align-items: center;
+  border-radius: 8px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.tk-header-end .tk-header-action:hover:not(.selected) {
+  background: var(--background-lightest, #f9fafc);
+}
+
+.tk-header-end .tk-header-action.selected {
+  border: 1px solid var(--border-light, #e1e4ea);
+  background: var(--background-lightest, #f9fafc);
+}
+
+.tk-header-end .tk-header-action.selected .tk-header-action-icon {
+  color: var(--primary-base, #8b5cf6);
+}
+
+.tk-header-end .tk-header-action-icon {
+  color: var(--icon-darkest, #222530);
+  font-size: 20px;
+  width: 20px;
+  height: 20px;
+}
+
+.tk-header i {
+  cursor: pointer;
+}
+
+.tk-bar-icons {
+  display: flex;
+  gap: 2px;
+  padding: 4px;
+  align-items: center;
+  color: var(--icon-darkest, #222530);
+}
+
+.tk-bar-icons.base {
+  padding: 8px;
+}
+
+.tk-bar-icons.large {
+  padding: 10px;
+}
+
+.tk-bar-icons i {
+  font-size: var(--tabs-items-base-icon-size, 20px);
+  padding: 4px;
+  cursor: pointer;
+}
+
+.tk-bar-icons i.base {
+  padding: 8px;
+}
+
+.tk-bar-icons i.large {
+  padding: 10px;
+}
+
+.divider {
+  display: flex;
+  width: 1px;
+  margin: 8px 4px;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: stretch;
+  background: var(--icon-light, #ccc);
+  border-radius: 999px;
+}
+
+.tk-header-bar {
+  background: var(--neutral-900, #1a1a1a);
+  color: var(--background-lightest, #ffffff);
+  box-shadow:
+    0px 2px 2px -1px var(--shadow-black-alpha-base, rgba(0, 0, 0, 0.1)),
+    0px 6px 12px -2px var(--shadow-black-alpha-base, rgba(0, 0, 0, 0.1)),
+    0px 8px 20px 0px var(--shadow-black-alpha-base, rgba(0, 0, 0, 0.1));
+}
+
+.tk-header-bar .w-full {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  height: 32px;
+}
+
+.tk-header-bar .w-full.base {
+  height: 40px;
+}
+
+.tk-header-bar .w-full.large {
+  height: 48px;
+}
+
+.tk-header-bar .tk-bar-icons {
+  color: var(--neutral-50, #ccc);
+}
+
+.tk-header-bar .divider {
+  background: var(--neutral-100, #e5e5e5);
+}
+
+.tk-header-submenu {
+  position: absolute;
+  padding: 8px 64px;
+  width: 100vw;
+  height: 48px;
+  background: var(--background-lightest, #ffffff);
+  color: var(--text-base, #333);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  box-shadow:
+    0px 2px 2px -1px var(--shadow-black-alpha-base, rgba(0, 0, 0, 0.1)),
+    0px 6px 12px -2px var(--shadow-black-alpha-base, rgba(0, 0, 0, 0.1)),
+    0px 8px 20px 0px var(--shadow-black-alpha-base, rgba(0, 0, 0, 0.1));
+}
+
+.tk-header-submenu .tk-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px;
+}
+
+.tk-header-submenu .tk-menu-item.active {
+  color: var(--text-darkest, #222530);
+}
